@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="icon" type="image/pgn" href="favicon.png">
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="game.css">
+</head>
+<body>
+    <a href="index.html" class="menu-btn">Menu</a>
+
+    <div class="rules-container">
+    <h1>Pravidla hry Snake</h1>
+    <h2>Cíl hry</h2>
+    <p>
+        Ovládej hada a sbírej jídlo, abys získal co nejvyšší skóre.
+    </p>
+    <h2>Ovládání</h2>
+    <ul>
+        <li>Šipka nahoru – pohyb nahoru</li>
+        <li>Šipka dolů – pohyb dolů</li>
+        <li>Šipka doleva – pohyb doleva</li>
+        <li>Šipka doprava – pohyb doprava</li>
+    </ul>
+    <h2>Jak hra funguje</h2>
+    <ul>
+        <li>Had se pohybuje po herním poli.</li>
+        <li>Za každé sebrané jídlo získáš 1 bod.</li>
+        <li>Po sebrání jídla se had prodlouží.</li>
+        <li>Čím delší had je, tím je hra těžší.</li>
+    </ul>
+    <h2>Konec hry</h2>
+    <ul>
+        <li>Narazíš do zdi.</li>
+        <li>Narazíš do vlastního těla.</li>
+    </ul>
+    <h2>Obtížnost</h2>
+    <p>
+        V nastavení hry můžeš změnit obtížnost.
+        Vyšší obtížnost znamená rychlejší pohyb hada.
+    </p>
+    <h2>Restart hry</h2>
+    <p>
+        Pomocí tlačítka Restart můžeš kdykoliv začít novou hru.
+    </p>
+        <select id="difficulty">
+            <option value="200">Easy</option>
+            <option value="120">Medium</option>
+            <option value="70">Hard</option>
+        </select>
+
+        <button id="save-btn">Save</button>
+    </div>
+
+
+
+
+
+    <script src="settings.js"></script>
+</body>
+</html>

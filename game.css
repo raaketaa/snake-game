@@ -1,0 +1,136 @@
+#gameBoard {
+    border: 3px solid black;
+}
+
+#score {
+    font-size: 100px;
+    font-family: "Permanent Marker", cursive;
+}
+
+body{
+    background-image: url("background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #111;
+}
+
+#container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.menu-btn{
+    top: 20px;
+    left: 30px;
+    position: absolute;
+    background-color: limegreen;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+
+.start-btn{
+    background-color: limegreen;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+
+.settings-btn{
+    background-color: limegreen;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+}
+.settings-btn:hover, .start-btn:hover, .menu-btn:hover, #save-btn:hover, #difficulty:hover, #restart-btn:hover{
+    background-color: green;
+}
+
+#menu{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+}
+
+.title{
+    font-family: "Permanent Marker", cursive;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+#save-btn{
+    background-color: limegreen;
+    padding: 10px 20px;
+    margin: 20px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+}
+
+#difficulty{
+    background-color: limegreen;
+    padding: 10px 20px;
+    margin: 20px;
+    border-radius: 10px;
+    color: white;
+}
+
+#restart-btn{
+    background-color: limegreen;
+    padding: 10px 20px;
+    margin: 20px;
+    border-radius: 10px;
+    color: white;
+    text-align: center;
+}
+
+#mute-btn{
+    font-size: 25px;
+    background: transparent;
+    cursor: pointer;
+    border: none;
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+}
+
+.rules-container{
+    width: 700px;
+    background-color: rgba(0,0,0,0.7);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px limegreen;
+    color: white;
+}
+h1{
+    text-align: center;
+    color: limegreen;
+    margin-bottom: 30px;
+}
+h2{
+    color: limegreen;
+    margin-top: 25px;
+}
+p, li{
+    font-size: 18px;
+    line-height: 1.6;
+}
+ul{
+    padding-left: 25px;
+}
